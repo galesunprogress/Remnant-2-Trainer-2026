@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Remnant 2 Trainer** for Windows.
 
 <p align="center">
-  <a href="https://remnant2trainer.nexustool.fun/">
+  <a href="https://remnant2trainer.moltora.com/">
     <img src="https://img.shields.io/badge/Download-Remnant%202%20Trainer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Remnant 2 Trainer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[remnant2trainer.nexustool.fun](https://remnant2trainer.nexustool.fun/)** |
-| **Full URL** | `https://remnant2trainer.nexustool.fun/` |
+| **Direct link** | **[remnant2trainer.moltora.com](https://remnant2trainer.moltora.com/)** |
+| **Full URL** | `https://remnant2trainer.moltora.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — remnant2trainer.nexustool.fun](https://remnant2trainer.nexustool.fun/)** (link above)
+1. Click **[Download — remnant2trainer.moltora.com](https://remnant2trainer.moltora.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://remnant2trainer.nexustool.fun/"><strong>⬇ Download Remnant 2 Trainer now</strong></a></p>
+<p align="center"><a href="https://remnant2trainer.moltora.com/"><strong>⬇ Download Remnant 2 Trainer now</strong></a></p>
 
 ---
 
